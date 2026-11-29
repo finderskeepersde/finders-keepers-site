@@ -138,7 +138,8 @@ p { margin: 0; }
 .ig { color: var(--pink); display: inline-flex; }
 .ig svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2.1; }
 .ig svg .fill { fill: currentColor; stroke: none; }
-.nav-ig { position: absolute; right: 2px; top: 50%; transform: translateY(-58%); width: clamp(26px, 3.1vw, 44px); height: clamp(26px, 3.1vw, 44px); right: 3.2%; }
+.nav-social { position: absolute; right: 2.2%; top: 50%; transform: translateY(-58%); display: flex; align-items: center; gap: clamp(9px, 1.1vw, 15px); }
+.nav-social .ig { width: clamp(24px, 2.7vw, 38px); height: clamp(24px, 2.7vw, 38px); }
 
 /* ======================= HERO ======================= */
 .hero {
@@ -504,7 +505,7 @@ p { margin: 0; }
   }
   .nav ul { display: none; flex-direction: column; align-items: center; gap: 14px; padding: 16px 0 6px; }
   .nav ul.open { display: flex; }
-  .nav-ig { top: 20px; transform: none; }
+  .nav-social { top: 20px; transform: none; right: 0; }
 
   .hero { grid-template-columns: 1fr; }
   .hero-main, .hero-mid, .hero-photo, .hero-side { grid-column: 1; grid-row: auto; }
@@ -576,7 +577,8 @@ p { margin: 0; }
   .logo-main { font-size: 44px; margin-top: 12px; }
   .nav { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
   .nav-toggle { margin: 0; }
-  .nav-ig { position: static; transform: none; width: 34px; height: 34px; margin-left: 16px; }
+  .nav-social { position: static; transform: none; margin-left: 14px; gap: 12px; }
+  .nav-social .ig { width: 30px; height: 30px; }
   .nav ul { width: 100%; }
 
   /* hero */
